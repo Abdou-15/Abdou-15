@@ -54,21 +54,27 @@ I am particularly interested in developing reliable engineering solutions, solvi
 - Product and Program Management
 - Engineering Leadership and Business Strategy
 
-## Engineering Visualization
+## Engineering Projects
 
-The application generates a process monitoring chart
-containing:
+### [Industrial Sensor Analyzer](https://github.com/Abdou-15/industrial-sensor-analyzer)
 
-- Temperature and pressure measurements
-- Nominal operating setpoints
-- Engineering tolerance bands
-- Out-of-tolerance measurement highlighting
-- Suspected frozen-sensor detection
+A Python-based engineering application for industrial sensor data analysis, process monitoring and fault detection.
 
-![industrial-sensor-analyzer](results/measurement_plot.png)
+**Key features:**
+- Synthetic industrial measurement generation
+- CSV data import and validation
+- Statistical analysis
+- Tolerance monitoring
+- Fault duration analysis
+- Frozen sensor detection
+- Automated engineering visualization
 
-The demonstration uses reproducible synthetic industrial
-measurements and simulated abnormal conditions.
+**Technologies:** Python, Pandas, NumPy, Matplotlib
+
+**Status:** In development
+
+[View Repository](https://github.com/Abdou-15/industrial-sensor-analyzer)
+![Sensor Monitoring Dashboard](https://raw.githubusercontent.com/Abdou-15/industrial-sensor-analyzer/main/results/measurement_plot.png)
 
 ## Continuous Development
 
