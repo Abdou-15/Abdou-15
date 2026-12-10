@@ -54,6 +54,22 @@ I am particularly interested in developing reliable engineering solutions, solvi
 - Product and Program Management
 - Engineering Leadership and Business Strategy
 
+## Engineering Visualization
+
+The application generates a process monitoring chart
+containing:
+
+- Temperature and pressure measurements
+- Nominal operating setpoints
+- Engineering tolerance bands
+- Out-of-tolerance measurement highlighting
+- Suspected frozen-sensor detection
+
+![industrial-sensor-analyzer](results/measurement_plot.png)
+
+The demonstration uses reproducible synthetic industrial
+measurements and simulated abnormal conditions.
+
 ## Continuous Development
 
 I continuously develop my technical and management competencies through practical experimentation, independent research and structured learning.
