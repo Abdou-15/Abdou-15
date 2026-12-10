@@ -74,7 +74,7 @@ A Python-based engineering application for industrial sensor data analysis, proc
 **Status:** In development
 
 [View Repository](https://github.com/Abdou-15/industrial-sensor-analyzer)
-![Sensor Monitoring Dashboard](https://raw.githubusercontent.com/Abdou-15/industrial-sensor-analyzer/main/results/measurement_plot.png)
+![Sensor Monitoring Dashboard](results/measurement_plot.png)
 
 ## Continuous Development
 
